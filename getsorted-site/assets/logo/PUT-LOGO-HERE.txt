@@ -1,0 +1,7 @@
+Drop your logo PNG here.
+
+Required filename:
+- getsorted-wordmark.png
+
+Export from Canva as PNG with transparent background, at least 800px wide.
+See README.md Step 2 for full instructions.

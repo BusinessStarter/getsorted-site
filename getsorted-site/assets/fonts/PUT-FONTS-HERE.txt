@@ -1,0 +1,7 @@
+Drop your Glacial Indifference font files here.
+
+Required filenames:
+- GlacialIndifference-Regular.otf
+- GlacialIndifference-Bold.otf
+
+See README.md Step 1 for full instructions.

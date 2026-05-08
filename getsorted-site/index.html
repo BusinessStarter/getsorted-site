@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>getSorted. — Coming soon</title>
+  <meta name="description" content="On-demand laundry pickup and delivery in Cape Town. Coming soon." />
+
+  <!-- Open Graph (for WhatsApp / social link previews) -->
+  <meta property="og:title" content="getSorted. — Coming soon" />
+  <meta property="og:description" content="On-demand laundry pickup and delivery in Cape Town. Coming soon." />
+  <meta property="og:type" content="website" />
+  <!-- Replace with your actual domain once live -->
+  <meta property="og:url" content="https://getsorted.co.za" />
+
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+
+  <nav>
+    <img src="assets/logo/getsorted-wordmark.png" alt="getSorted." class="logo-img" />
+    <div class="badge">Coming soon</div>
+  </nav>
+
+  <main>
+    <div class="eyebrow"><span class="eyebrow-line"></span>Cape Town<span class="eyebrow-line"></span></div>
+
+    <h1>The last time you'll<br>do your own <em>laundry.</em></h1>
+
+    <div class="accent-line"></div>
+
+    <p class="subhead">
+      On-demand laundry pickup and delivery, built for people with
+      <strong>better things to do.</strong> We collect, wash, dry, fold,
+      and bring it back. You just live your life.
+    </p>
+
+    <!-- 
+      MAILCHIMP FORM
+      When your Mailchimp account is set up:
+      1. Go to Audience > Signup forms > Embedded forms
+      2. Copy your form action URL (looks like: https://xxx.us1.list-manage.com/subscribe/post?u=xxx&id=xxx)
+      3. Replace the action="#" below with that URL
+      4. The input name="EMAIL" must stay exactly as-is — Mailchimp requires it
+    -->
+    <form
+      id="signup-form"
+      action="#"
+      method="post"
+      target="_blank"
+      novalidate
+    >
+      <div class="form-wrap" id="form-wrap">
+        <input
+          type="email"
+          name="EMAIL"
+          id="email-input"
+          placeholder="your@email.com"
+          aria-label="Email address"
+          required
+        />
+        <button type="submit">Get early access</button>
+      </div>
+      <p class="form-note" id="form-note">No spam. Just a heads-up when we launch.</p>
+    </form>
+
+    <div class="success-msg" id="success-msg" role="alert" aria-live="polite">
+      <div class="success-icon" aria-hidden="true">
+        <svg width="12" height="10" viewBox="0 0 12 10" fill="none">
+          <path d="M1 5L4.5 8.5L11 1.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <p>You're on the list. We'll be in touch soon.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 getSorted. Cape Town.</p>
+    <!-- Replace with your actual email address -->
+    <a href="mailto:hello@get-sorted.com">hello@get-sorted.com</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
